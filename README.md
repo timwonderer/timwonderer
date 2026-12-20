@@ -14,23 +14,34 @@ Because I am a classroom teacher who just happens to write apps for fun, my work
 
 ## Current Project
 
-### Classroom Token Hub
-> [!NOTE]
-> Version 2 launched on September 26, 2026, and is in daily use in real classrooms. Version 1 reached end-of-service on July 1, 2026, and is preserved in the repository for the record.
+### Classroom Token Hub (CTH)
+A classroom reward-management system (classroom economy system) that uses simulated financial product to engage students in personal responsibilities, financial literacy, and decision making. Originally built out of spite but quickly expanded to become one of the most overengineered fake money app for student to buy chips and late work passes. 
 
-A production web application that helps teachers run classroom economies while making economic systems visible, fair, and understandable for students. It was originally built out of spite and annoyance because existing platforms are pretty terrible (in my opinion anyway). It was never my intention to build a full-featured platform that has:
+**Features include:**
 
-* multi-tenant architecture
-* financial ledger
-* banking and payroll
-* rent and insurance systems
-* classroom store
-* hall pass management
-* analytics
-* accessibility
-* security-first identity design
+* Checking account and saving account for each student (with interest too!)
+* Multitenency with each class being an isolated universe
+* Teachers can manage multiple classes, students can join multiple classes
+* Simulated financial products such as rent, insurance, payroll, and store
+* Unified economic engine that sets the economic baseline for the classroom and economic pressure on spending and earning
+* Pricing recommendation on store items, rent obligation, insurance premium, and interest rate relative to payroll
+* Integrated hall pass management with publicly accessible verification page for school personnnel
+* Separate authentication workflow for teachers, students, and operators.
+* Minimal private information collection and strict delete only retirement
+* Closed-Loop accont recovery for students (TISAR) and for teachers (SATAR) without any support agents.
+* Extensive user suport documentation and developer documentation
+* Free, open to anyone, and available for self-hosting
 
-Version 2 is a ground-up rewrite. Every rule the app follows was written down first, and the code was made to obey it. It went live after 18 months of development and a lot of lessons from Version 1, and my own students have been putting it through its paces ever since.
+> [!WARNING]
+> Guided installation is suspended. v2.7.4 is the current recommended release, and it runs the official Classroom Token Hub service.
+> 
+> The self-hosting handbook's guided installation was last validated on v2.7.0, which has a known security vulnerability. The procedure has not yet been validated on an unaffected release, so its installation pages are not published until it has been.
+> The suspension covers this guided procedure only. Releases are still published on GitHub, and operators can still deploy independently from the source.
+
+
+
+
+
 
 ## Engineering Philosophy
 
