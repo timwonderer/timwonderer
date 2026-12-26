@@ -14,7 +14,9 @@ Because I am a classroom teacher who just happens to write apps for fun, my work
 
 ## Current Project
 
-### Classroom Token Hub (CTH)
+### Classroom Token Hub (CTH) ![Version](https://img.shields.io/github/v/release/timwonderer/classroom-token-hub)
+
+
 A classroom reward-management system (classroom economy system) that uses simulated financial product to engage students in personal responsibilities, financial literacy, and decision making. Originally built out of spite but quickly expanded to become one of the most overengineered fake money app for student to buy chips and late work passes. 
 
 **Features include:**
@@ -30,13 +32,13 @@ A classroom reward-management system (classroom economy system) that uses simula
 * Minimal private information collection and strict delete only retirement
 * Closed-Loop accont recovery for students (TISAR) and for teachers (SATAR) without any support agents.
 * Extensive user suport documentation and developer documentation
+* Multifactor authentication by default for teachers (Authenticator/TOTP + Passkey)
 * Free, open to anyone, and available for self-hosting
 
 > [!WARNING]
-> Guided installation is suspended. v2.7.4 is the current recommended release, and it runs the official Classroom Token Hub service.
+> Guided installation is suspended. The version stated above is the current recommended release, and it runs the official Classroom Token Hub service.
 > 
-> The self-hosting handbook's guided installation was last validated on v2.7.0, which has a known security vulnerability. The procedure has not yet been validated on an unaffected release, so its installation pages are not published until it has been.
-> The suspension covers this guided procedure only. Releases are still published on GitHub, and operators can still deploy independently from the source.
+> The self-hosting handbook's guided installation was last validated on v2.7.0, which has a known security vulnerability. Experienced operator and maintainer may still clone or fork the project to manually deploy the most recent version on their own. The guided self-hosting option will remain suspended until further notice.
 
 
 
