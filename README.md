@@ -32,7 +32,7 @@ A classroom reward-management system (classroom economy system) that uses simula
 * Minimal private information collection and strict delete only retirement
 * Closed-Loop accont recovery for students (TISAR) and for teachers (SATAR) without any support agents.
 * Extensive user suport documentation and developer documentation
-* Multifactor authentication by default for teachers (Authenticator/TOTP + Passkey)
+* Forgetfulness-proof authentication for teachers using TOTP or Passkey with options to replace them anytime
 * Free, open to anyone, and available for self-hosting
 
 > [!WARNING]
